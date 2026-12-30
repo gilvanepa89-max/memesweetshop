@@ -1,0 +1,6 @@
+{
+  "name": "MEME SWEET SHOP",
+  "description": "Jogo 3D de terror, sobrevivência e humor absurdo em primeira pessoa com os 9 memes oficiais, câmeras 3D reais, inventário e 5 noites + Noite Personalizada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
